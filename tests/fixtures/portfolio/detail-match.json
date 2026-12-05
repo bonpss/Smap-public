@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "summary": {"selected": 5, "successful": 4, "errors": 0},
+  "results": [
+    {
+      "candidate": {"name": "Acme", "startup_url": "https://fund.example/portfolio/acme", "evidence_quote": "Acme card"},
+      "detail_url": "https://fund.example/portfolio/acme",
+      "external_website": "https://www.acme.io/about",
+      "redirects": 0,
+      "errors": []
+    },
+    {
+      "candidate": {"name": "Beta", "startup_url": "https://fund.example/portfolio/beta", "evidence_quote": "Beta card"},
+      "detail_url": "https://fund.example/portfolio/beta",
+      "external_website": "https://unknown.example",
+      "redirects": 0,
+      "errors": []
+    },
+    {
+      "candidate": {"name": "Gamma", "startup_url": "https://fund.example/portfolio/gamma", "evidence_quote": "Gamma card"},
+      "detail_url": "https://fund.example/portfolio/gamma",
+      "external_website": null,
+      "redirects": 0,
+      "errors": []
+    },
+    {
+      "candidate": {"name": "Collision", "startup_url": "https://fund.example/portfolio/collision", "evidence_quote": "Collision card"},
+      "detail_url": "https://fund.example/portfolio/collision",
+      "external_website": "https://shared.example",
+      "redirects": 0,
+      "errors": []
+    },
+    {
+      "candidate": {"name": "Broken", "startup_url": "https://fund.example/portfolio/broken", "evidence_quote": "Broken card"},
+      "detail_url": "https://fund.example/portfolio/broken",
+      "external_website": null,
+      "redirects": 0,
+      "errors": [{"error": "HTTPStatus", "status": 500}]
+    }
+  ]
+}
