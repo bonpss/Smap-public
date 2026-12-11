@@ -1,0 +1,76 @@
+.bmad-loop/
+_bmad/
+_bmad-output/
+.claude/
+.cursor/
+.vscode/
+.log_review_pending.json
+
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets
+.env
+
+# OS
+.DS_Store
+
+# One-off fix scripts, already applied -- kept locally, not on GitHub
+_tmp_fix_payment.py
+fix_compute_tag.py
+fix_mlops_tag.py
+
+# One-off maintenance scripts, already applied -- kept locally, not on GitHub
+audit_taxonomy.py
+backfill_specific.py
+fix_empty_subsectors.py
+fix_redundant_uncategorized.py
+log_review.py
+readiness_check.py
+recalibrate_competitors.py
+
+# BMAD-generated docs -- internal bookkeeping, not committed
+docs/api-contracts.md
+docs/architecture.md
+docs/data-models.md
+docs/development-guide.md
+docs/index.md
+docs/project-overview.md
+docs/project-scan-report.json
+docs/source-tree-analysis.md
+
+# Real database content / reports -- not committed
+audit_report.json
+graph_analysis_report.json
+audit_stale_competitors_report.json
+backfill_progress.txt
+backfill_isolates_live.log
+audit_model_dev_platforms_report.json
+audit_model_dev_platforms_segmentation.json
+
+# Startup logos -- local asset cache, not committed
+assets/logos/
+
+# maintenance script outputs
+taxonomy_diagnostic.json
+competitor_recompute_report.json
+competitor_c_report.json
+competitor_c_pairs.jsonl
+competitor_recompute_progress.txt
+
+# funding prototype: local caches and SQLite store (never committed)
+funding/cache/
+funding/local.db
+# Every generated evaluation page, not just the default name: the 3,265-startup
+# one is 5.5 MB and is rebuilt any time from the store with `funding.cli report`.
+funding_report*.html
+# The unzipped v3 spike archive, 119 MB. `import-spike` reads it to rebuild the
+# 52 sample startups for free, and the fixtures the tests need were copied into
+# tests/fixtures/funding/ -- so the archive itself has no business in history.
+smap-funding-proto/
+
+# Scraped favicons/logos: a local cache, the served copies live in Cloudflare R2
+assets/logos/

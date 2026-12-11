@@ -1,0 +1,851 @@
+[
+  {
+    "slug": "brellium-2026",
+    "url": "https://www.finsmes.com/2026/10/brellium-raises-23m-in-funding.html",
+    "date": "2026-10-13",
+    "name": "Brellium",
+    "domain": "brellium.com",
+    "country": "US",
+    "title": "Brellium Raises $23M in Funding",
+    "text": "Brellium, a NYC-based AI-powered clinical compliance platform, raised $23M in venture funding. The round was led by Left Lane Capital and First Round Capital with participation from Digital Health Venture Partners. The company intends to use the funds to expand operations and its development efforts.",
+    "evidence": "Brellium, a NYC-based AI-powered clinical compliance platform, raised $23M in venture funding.",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "Left Lane Capital",
+        "First Round Capital"
+      ],
+      "investor": [
+        "Digital Health Venture Partners"
+      ]
+    },
+    "expected_amounts": [
+      23000000
+    ],
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": null,
+          "round_type": null,
+          "amounts": [
+            {
+              "amount_raw": "$23M",
+              "amount": 23000000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            }
+          ],
+          "participants": [
+            {
+              "name": "Left Lane Capital",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "First Round Capital",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "Digital Health Venture Partners",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2026-10-13",
+            "basis": "article_date"
+          },
+          "evidence": "Brellium, a NYC-based AI-powered clinical compliance platform, raised $23M in venture funding."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": null
+  },
+  {
+    "slug": "brellium-2025",
+    "url": "https://www.finsmes.com/2025/04/brellium-raises-13-7m-in-series-a-funding.html",
+    "date": "2025-04-21",
+    "name": "Brellium",
+    "domain": "brellium.com",
+    "country": "US",
+    "title": "Brellium Raises $13.7M in Series A Funding",
+    "text": "Brellium, a New York based provider of an AI-Powered clinical compliance platform, raised $13.7m in Series A funding. The round was co-led by First Round Capital and Left Lane Capital, with participation from Menlo Ventures, Digital Health Venture Partners, and Necessary Ventures, alongside a group of angel investors including Andrew Adams (CEO of Headway), Steve Gutentag and Demitri Karagas (co-founders of Thirty Madison), Cory Levy (Z Fellows), and Fiat Ventures.",
+    "evidence": "Brellium, a New York based provider of an AI-Powered clinical compliance platform, raised $13.7m in Series A funding.",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "First Round Capital",
+        "Left Lane Capital"
+      ],
+      "investor": [
+        "Menlo Ventures",
+        "Digital Health Venture Partners",
+        "Necessary Ventures"
+      ]
+    },
+    "expected_amounts": [
+      13700000
+    ],
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": "series A",
+          "round_type": "series A",
+          "amounts": [
+            {
+              "amount_raw": "$13.7m",
+              "amount": 13700000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            }
+          ],
+          "participants": [
+            {
+              "name": "First Round Capital",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "Left Lane Capital",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "Menlo Ventures",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Digital Health Venture Partners",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Necessary Ventures",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2025-04-21",
+            "basis": "article_date"
+          },
+          "evidence": "Brellium, a New York based provider of an AI-Powered clinical compliance platform, raised $13.7m in Series A funding."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": "series A"
+  },
+  {
+    "slug": "lmarena",
+    "url": "https://www.finsmes.com/2025/05/lmarena-raises-100m-in-seed-funding.html",
+    "date": "2025-05-22",
+    "name": "LMArena",
+    "domain": "lmarena.ai",
+    "country": "US",
+    "title": "LMArena Raises $100M in Seed Funding",
+    "text": "LMArena, a San Francisco, CA-based provider of an open community platform for AI models, raised $100M in Seed funding. The round was led by a16z and UC Investments (University of California) with participation from Lightspeed, Laude Ventures, Felicis, Kleiner Perkins and The House Fund.",
+    "evidence": "LMArena, a San Francisco, CA-based provider of an open community platform for AI models, raised $100M in Seed funding.",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "a16z",
+        "UC Investments"
+      ],
+      "investor": [
+        "Lightspeed",
+        "Laude Ventures",
+        "Felicis",
+        "Kleiner Perkins",
+        "The House Fund"
+      ]
+    },
+    "expected_amounts": [
+      100000000
+    ],
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": "seed",
+          "round_type": "seed",
+          "amounts": [
+            {
+              "amount_raw": "$100M",
+              "amount": 100000000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            }
+          ],
+          "participants": [
+            {
+              "name": "a16z",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "UC Investments",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "Lightspeed",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Laude Ventures",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Felicis",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Kleiner Perkins",
+              "participant_role": "investor"
+            },
+            {
+              "name": "The House Fund",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2025-05-22",
+            "basis": "article_date"
+          },
+          "evidence": "LMArena, a San Francisco, CA-based provider of an open community platform for AI models, raised $100M in Seed funding."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": "seed"
+  },
+  {
+    "slug": "paradigm-health",
+    "url": "https://www.finsmes.com/2025/12/paradigm-health-raises-78m-in-series-b-funding.html",
+    "date": "2025-12-04",
+    "name": "Paradigm Health",
+    "domain": "paradigmhealth.com",
+    "country": "US",
+    "title": "Paradigm Health Raises $78M in Series B Funding",
+    "text": "Paradigm Health, a Columbus, OH-based technology company supporting the clinical research ecosystem, raised $78M in Series B funding. The round was led by ARCH Venture Partners, with participation from new investor DFJ Growth and existing investors F-Prime, General Catalyst, GV, Lux Capital, Mubadala Capital, the American Cancer Society’s BrightEdge Fund, and others.",
+    "evidence": "Paradigm Health, a Columbus, OH-based technology company supporting the clinical research ecosystem, raised $78M in Series B funding.",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "ARCH Venture Partners"
+      ],
+      "investor": [
+        "DFJ Growth",
+        "F-Prime",
+        "General Catalyst",
+        "GV",
+        "Lux Capital",
+        "Mubadala Capital",
+        "BrightEdge Fund"
+      ]
+    },
+    "expected_amounts": [
+      78000000
+    ],
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": "series B",
+          "round_type": "series B",
+          "amounts": [
+            {
+              "amount_raw": "$78M",
+              "amount": 78000000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            }
+          ],
+          "participants": [
+            {
+              "name": "ARCH Venture Partners",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "DFJ Growth",
+              "participant_role": "investor"
+            },
+            {
+              "name": "F-Prime",
+              "participant_role": "investor"
+            },
+            {
+              "name": "General Catalyst",
+              "participant_role": "investor"
+            },
+            {
+              "name": "GV",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Lux Capital",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Mubadala Capital",
+              "participant_role": "investor"
+            },
+            {
+              "name": "BrightEdge Fund",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2025-12-04",
+            "basis": "article_date"
+          },
+          "evidence": "Paradigm Health, a Columbus, OH-based technology company supporting the clinical research ecosystem, raised $78M in Series B funding."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": "series B"
+  },
+  {
+    "slug": "covu",
+    "url": "https://www.finsmes.com/2025/02/covu-raises-additional-10m-series-a-to-over-22m-total-funding-to-32m.html",
+    "date": "2025-02-20",
+    "name": "COVU",
+    "domain": "covu.com",
+    "country": "US",
+    "title": "COVU Raises Additional $10M; Series A to Over $22M; Total Funding to $32M",
+    "text": "COVU, a San Francisco, CA-based AI-native company which specializes in insurance customer management and risk advisory, raised additional $10M, increasing its Series A to $22M, bringing its total funding to date to $32M. The latest round was led by Benhamou Global Ventures (BGV), the lead investor from COVU’s initial Series A, with participation from True Global Ventures (TGV) as a new investor. This announcement follows COVU’s previously announced $12.5m Series A. The company is now in the process of securing over $30m in additional debt financing to further scale its platform.",
+    "evidence": "COVU, a San Francisco, CA-based AI-native company which specializes in insurance customer management and risk advisory, raised additional $10M",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "Benhamou Global Ventures"
+      ],
+      "investor": [
+        "True Global Ventures"
+      ]
+    },
+    "expected_amounts": [
+      10000000
+    ],
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": "series A",
+          "round_type": "series A",
+          "amounts": [
+            {
+              "amount_raw": "$10M",
+              "amount": 10000000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            },
+            {
+              "amount_raw": "$32M",
+              "amount": 32000000,
+              "currency": "USD",
+              "amount_role": "cumulative_total"
+            },
+            {
+              "amount_raw": "$22M",
+              "amount": 22000000,
+              "currency": "USD",
+              "amount_role": "cumulative_total"
+            },
+            {
+              "amount_raw": "$30m",
+              "amount": 30000000,
+              "currency": "USD",
+              "amount_role": "offering_ceiling"
+            }
+          ],
+          "participants": [
+            {
+              "name": "Benhamou Global Ventures",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "True Global Ventures",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2025-02-20",
+            "basis": "article_date"
+          },
+          "evidence": "COVU, a San Francisco, CA-based AI-native company which specializes in insurance customer management and risk advisory, raised additional $10M"
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": "series A"
+  },
+  {
+    "slug": "socure",
+    "url": "https://www.finsmes.com/2026/08/socure-raises-156m-acquires-fravity.html",
+    "date": "2026-08-27",
+    "name": "Socure",
+    "domain": "socure.com",
+    "country": "US",
+    "title": "Socure Raises $156M; Acquires Fravity",
+    "text": "Socure, an Incline VIllage, Nevada-based provider of trust infrastructure for global identity and risk intelligence, completed a funding round totaling $156M that values it at $5.2 billion. The round was led by Summit Partners with participation from Goldman Sachs Alternatives, Wells Fargo, Docusign, and others, and included both primary capital and an existing employee secondary tender offer. The company also announced the acquisition of Fravity, an agentic platform that automates fraud, risk, and compliance operations.",
+    "evidence": "Socure, an Incline VIllage, Nevada-based provider of trust infrastructure for global identity and risk intelligence, completed a funding round totaling $156M that values it at $5.2 billion.",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "Summit Partners"
+      ],
+      "investor": [
+        "Goldman Sachs Alternatives",
+        "Wells Fargo",
+        "Docusign"
+      ]
+    },
+    "expected_amounts": [],
+    "precision_note": "The $156M total includes primary capital and a secondary tender without a split. No defensible primary financing amount can be projected; $156M is an unallocated mixed transaction total, not new capital.",
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": null,
+          "round_type": null,
+          "amounts": [
+            {
+              "amount_raw": "$156M",
+              "amount": 156000000,
+              "currency": "USD",
+              "amount_role": "unknown"
+            },
+            {
+              "amount_raw": "$5.2 billion",
+              "amount": 5200000000,
+              "currency": "USD",
+              "amount_role": "valuation"
+            }
+          ],
+          "participants": [
+            {
+              "name": "Summit Partners",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "Goldman Sachs Alternatives",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Wells Fargo",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Docusign",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2026-08-27",
+            "basis": "article_date"
+          },
+          "evidence": "Socure, an Incline VIllage, Nevada-based provider of trust infrastructure for global identity and risk intelligence, completed a funding round totaling $156M that values it at $5.2 billion."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": null
+  },
+  {
+    "slug": "truelayer",
+    "url": "https://www.finsmes.com/2026/10/truelayer-raises-27m-in-funding.html",
+    "date": "2026-10-08",
+    "name": "TrueLayer",
+    "domain": "truelayer.com",
+    "country": "GB",
+    "title": "TrueLayer Raises $27M in Funding",
+    "text": "TrueLayer, a London, UK-based provider of a Pay by Bank network, raised $27m in funding. The round was led by CDP Venture Capital (Cassa Depositi e Prestiti group), alongside a consortium of existing and new investors.",
+    "evidence": "TrueLayer, a London, UK-based provider of a Pay by Bank network, raised $27m in funding.",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "CDP Venture Capital"
+      ],
+      "investor": []
+    },
+    "expected_amounts": [
+      27000000
+    ],
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": null,
+          "round_type": null,
+          "amounts": [
+            {
+              "amount_raw": "$27m",
+              "amount": 27000000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            }
+          ],
+          "participants": [
+            {
+              "name": "CDP Venture Capital",
+              "participant_role": "lead_investor"
+            }
+          ],
+          "event_date": {
+            "value": "2026-10-08",
+            "basis": "article_date"
+          },
+          "evidence": "TrueLayer, a London, UK-based provider of a Pay by Bank network, raised $27m in funding."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": null
+  },
+  {
+    "slug": "croivalve",
+    "url": "https://www.finsmes.com/2026/06/croivalve-raises-36m-in-series-b-funding.html",
+    "date": "2026-06-23",
+    "name": "CroíValve",
+    "domain": "croivalve.com",
+    "country": "IE",
+    "title": "CroíValve Raises $36M in Series B Funding",
+    "text": "CroíValve, a Dublin, Ireland-based medical device company focused on the development of a new transcatheter device for the treatment of tricuspid regurgitation, raised $20M Series B expansion financing. The financing included new investors BGF and EIC, along with participation from current investors including the MedTech Syndicate. The raise brought the total amount to of Series B $36M. CroíValve also announced $7M from European Innovation Council (EIC) and DTIF in grant financing and added Tim Rea, Co-Head of Early Stage investments at BGF, to its Board of Directors.",
+    "evidence": "CroíValve, a Dublin, Ireland-based medical device company focused on the development of a new transcatheter device for the treatment of tricuspid regurgitation, raised $20M Series B expansion financing.",
+    "currency": "USD",
+    "participants": {
+      "lead": [],
+      "investor": [
+        "BGF",
+        "EIC",
+        "MedTech Syndicate"
+      ]
+    },
+    "expected_amounts": [
+      20000000
+    ],
+    "precision_note": "Separate $7M grant; do not conflate with $20M equity expansion or $36M Series B aggregate.",
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": "series B",
+          "round_type": "series B",
+          "amounts": [
+            {
+              "amount_raw": "$20M",
+              "amount": 20000000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            },
+            {
+              "amount_raw": "$36M",
+              "amount": 36000000,
+              "currency": "USD",
+              "amount_role": "cumulative_total"
+            }
+          ],
+          "participants": [
+            {
+              "name": "BGF",
+              "participant_role": "investor"
+            },
+            {
+              "name": "EIC",
+              "participant_role": "investor"
+            },
+            {
+              "name": "MedTech Syndicate",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2026-06-23",
+            "basis": "article_date"
+          },
+          "evidence": "CroíValve, a Dublin, Ireland-based medical device company focused on the development of a new transcatheter device for the treatment of tricuspid regurgitation, raised $20M Series B expansion financing."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": "series B"
+  },
+  {
+    "slug": "paid",
+    "url": "https://www.finsmes.com/2025/09/paid-raises-21m-in-seed-funding.html",
+    "date": "2025-09-29",
+    "name": "Paid",
+    "domain": "paid.ai",
+    "country": "GB",
+    "title": "Paid Raises $21M in Seed Funding",
+    "text": "Paid, a London, UK-based company building critical infrastructure to grow the AI agent economy, raised $21M in Seed funding. The round was led by Lightspeed Venture Partners with participation from new investor FUSE and existing investor EQT Ventures. The raise brought the total funding raised to $33.3M.",
+    "evidence": "Paid, a London, UK-based company building critical infrastructure to grow the AI agent economy, raised $21M in Seed funding.",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "Lightspeed Venture Partners"
+      ],
+      "investor": [
+        "FUSE",
+        "EQT Ventures"
+      ]
+    },
+    "expected_amounts": [
+      21000000
+    ],
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": "seed",
+          "round_type": "seed",
+          "amounts": [
+            {
+              "amount_raw": "$21M",
+              "amount": 21000000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            },
+            {
+              "amount_raw": "$33.3M",
+              "amount": 33300000,
+              "currency": "USD",
+              "amount_role": "cumulative_total"
+            }
+          ],
+          "participants": [
+            {
+              "name": "Lightspeed Venture Partners",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "FUSE",
+              "participant_role": "investor"
+            },
+            {
+              "name": "EQT Ventures",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2025-09-29",
+            "basis": "article_date"
+          },
+          "evidence": "Paid, a London, UK-based company building critical infrastructure to grow the AI agent economy, raised $21M in Seed funding."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": "seed"
+  },
+  {
+    "slug": "ineffable-intelligence",
+    "url": "https://www.finsmes.com/2026/04/ineffable-intelligence-raises-1-1-billion-in-funding-at-5-1-billion-post-money-valuation.html",
+    "date": "2026-04-28",
+    "name": "Ineffable Intelligence",
+    "domain": "ineffable.ai",
+    "country": "GB",
+    "title": "Ineffable Intelligence Raises $1.1 Billion in funding at $5.1 Billion Post-Money Valuation",
+    "text": "Ineffable Intelligence, a London, UK-based superintelligence startup, raised $1.1 billion in funding at a $5.1 billion post-money valuation. The round was co-led by Sequoia Capital and Lightspeed Venture Partners, with participation from Index Ventures, Google, Nvidia, British Business Bank, and Sovereign AI.",
+    "evidence": "Ineffable Intelligence, a London, UK-based superintelligence startup, raised $1.1 billion in funding at a $5.1 billion post-money valuation.",
+    "currency": "USD",
+    "participants": {
+      "lead": [
+        "Sequoia Capital",
+        "Lightspeed Venture Partners"
+      ],
+      "investor": [
+        "Index Ventures",
+        "Google",
+        "Nvidia",
+        "British Business Bank",
+        "Sovereign AI"
+      ]
+    },
+    "expected_amounts": [
+      1100000000
+    ],
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "equity_financing",
+          "event_status": "closed",
+          "round_label_in_source": null,
+          "round_type": null,
+          "amounts": [
+            {
+              "amount_raw": "$1.1 billion",
+              "amount": 1100000000,
+              "currency": "USD",
+              "amount_role": "round_total"
+            },
+            {
+              "amount_raw": "$5.1 billion",
+              "amount": 5100000000,
+              "currency": "USD",
+              "amount_role": "valuation"
+            }
+          ],
+          "participants": [
+            {
+              "name": "Sequoia Capital",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "Lightspeed Venture Partners",
+              "participant_role": "lead_investor"
+            },
+            {
+              "name": "Index Ventures",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Google",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Nvidia",
+              "participant_role": "investor"
+            },
+            {
+              "name": "British Business Bank",
+              "participant_role": "investor"
+            },
+            {
+              "name": "Sovereign AI",
+              "participant_role": "investor"
+            }
+          ],
+          "event_date": {
+            "value": "2026-04-28",
+            "basis": "article_date"
+          },
+          "evidence": "Ineffable Intelligence, a London, UK-based superintelligence startup, raised $1.1 billion in funding at a $5.1 billion post-money valuation."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": null
+  },
+  {
+    "slug": "stingray-tunein",
+    "url": "https://www.finsmes.com/2025/11/stingray-acquires-tunein.html",
+    "date": "2025-11-12",
+    "name": "Stingray",
+    "domain": "stingray.com",
+    "country": "CA",
+    "title": "Stingray Acquires TuneIn",
+    "text": "Stingray Group Inc. (TSX: RAY.A; RAY.B), a Montreal, Canada-based provider of music and video content distribution, business services, and advertising solutions, entered into a definitive agreement to acquire TuneIn Holdings, Inc., a live audio streaming and ad monetization company. The transaction is valued at up to US$175m, based on TuneIn’s forecasted sales of US$110m and adjusted EBITDA of US$30m for the twelve-month period ending December 31, 2025. Stingray will pay US$150m at closing and up to US$25m 12 months following the closing. Stingray secured an additional US$150m term loan under its renewed credit facility to finance the transaction. The transaction is subject to the receipt of the approval of TuneIn’s stockholders, applicable regulatory approvals as well as customary closing conditions for transactions of this nature and is expected to close by year-end 2025.",
+    "evidence": "Stingray Group Inc. entered into a definitive agreement to acquire TuneIn Holdings, Inc.",
+    "participants": {
+      "lead": [],
+      "investor": []
+    },
+    "expected_amounts": [],
+    "precision_note": "Acquisition consideration and buyer's acquisition loan are not a startup funding round.",
+    "raw": {
+      "schema_version": "funding_mentions_v2",
+      "source_check": {
+        "A1": true
+      },
+      "entity_confidence": "high",
+      "funding_mentions": [
+        {
+          "source_id": "A1",
+          "event_kind": "acquisition",
+          "event_status": "announced",
+          "round_label_in_source": null,
+          "round_type": null,
+          "amounts": [],
+          "participants": [],
+          "event_date": {
+            "value": "2025-11-12",
+            "basis": "article_date"
+          },
+          "evidence": "Stingray Group Inc. entered into a definitive agreement to acquire TuneIn Holdings, Inc."
+        }
+      ],
+      "acquisition_mentions": [],
+      "news_ids": []
+    },
+    "expected_type": null,
+    "currency": "USD"
+  }
+]
