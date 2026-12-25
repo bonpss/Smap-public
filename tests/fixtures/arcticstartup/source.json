@@ -1,0 +1,12 @@
+{
+  "name": "ArcticStartup",
+  "feed_url": "https://arcticstartup.com/feed/",
+  "publisher_url": "https://arcticstartup.com/opper-ai-raises-3m-pre-seed/",
+  "article": {
+    "title": "Swedish Opper AI raises oversubscribed pre-seed to build infrastructure for AI developers",
+    "published": "2025-07-15T00:00:00+00:00",
+    "text": "Opper AI, a Stockholm-based startup, has closed a €2.5 million pre-seed round to support the launch of its Task Completion API."
+  },
+  "rss": "<?xml version=\"1.0\"?><rss version=\"2.0\"><channel><title>ArcticStartup</title><item><title>Swedish Opper AI raises oversubscribed pre-seed</title><link>https://arcticstartup.com/opper-ai-raises-3m-pre-seed/</link><description>Opper AI has closed a €2.5 million pre-seed round.</description><pubDate>Tue, 15 Jul 2025 09:00:00 +0000</pubDate></item></channel></rss>",
+  "atom": "<?xml version=\"1.0\"?><feed xmlns=\"http://www.w3.org/2005/Atom\"><title>ArcticStartup</title><entry><title>Opper AI closes pre-seed</title><link rel=\"alternate\" href=\"https://arcticstartup.com/opper-ai-raises-3m-pre-seed/\"/><summary>€2.5 million pre-seed round</summary><updated>2025-07-15T09:00:00Z</updated></entry></feed>"
+}
